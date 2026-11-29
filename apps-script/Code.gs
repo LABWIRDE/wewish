@@ -17,6 +17,10 @@ var FILL_MIN_ITEMS = 3;          // F21
 var DAILY_WRITE_LIMIT = 1000;    // new records per day for the whole service
 var MAX = { name: 60, title: 120, comment: 500, url: 500, links: 5 };
 
+// Data spreadsheet: the one this script is bound to. For a standalone script project paste its ID here.
+var SHEET_ID = '';
+function book() { return SpreadsheetApp.getActive() || SpreadsheetApp.openById(SHEET_ID); }
+
 var SCHEMA = {
   groups:       ['id', 'name', 'view_key', 'admin_key', 'santa_enabled', 'created_at'],
   group_events: ['id', 'group_id', 'type', 'day', 'month', 'title'],
@@ -32,7 +36,7 @@ var FIXED_EVENTS = { christmas: { day: 25, month: 12 }, newyear: { day: 31, mont
 /* ------------------------------------------------------------------ setup */
 
 function setup() {
-  var ss = SpreadsheetApp.getActive();
+  var ss = book();
   Object.keys(SCHEMA).forEach(function (name) {
     var sh = ss.getSheetByName(name) || ss.insertSheet(name);
     sh.getRange(1, 1, sh.getMaxRows(), SCHEMA[name].length).setNumberFormat('@');
@@ -94,7 +98,7 @@ function fail(code) { var e = new Error(code); e.userError = code; throw e; }
 
 /* ------------------------------------------------------------------ data layer */
 
-function Db() { this.cache = {}; this.ss = SpreadsheetApp.getActive(); }
+function Db() { this.cache = {}; this.ss = book(); }
 
 Db.prototype.sheet = function (name) {
   var sh = this.ss.getSheetByName(name);
