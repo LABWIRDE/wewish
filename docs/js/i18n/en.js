@@ -119,7 +119,7 @@
 
     privacy: 'Privacy',
     privacy_text:
-      '## Responsible\n\nWIR.DE aktive Nachbarn. Contact details: see Impressum.\n\n' +
+      '## Responsible\n\nWIR.DE Aktive Nachbarn UG (haftungsbeschränkt). Contact details: see Impressum.\n\n' +
       '## What is stored\n\nName or nickname of list owners, day and month of their occasion (no year), wishes (title, links, price, picture, comment). Reservations are stored anonymously: no name or contact of the giver.\n\n' +
       '## Where\n\nThe data is in a Google Sheet in Google Workspace; only the admin has access. The site is hosted on GitHub Pages. GitHub and Google keep their own technical logs (e.g. IP addresses).\n\n' +
       '## In your browser\n\nOnly your keys (personal link, group links, cancel codes) and your language. No cookies, no analytics, no ads.\n\n' +

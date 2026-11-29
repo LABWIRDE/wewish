@@ -119,7 +119,7 @@
 
     privacy: 'Datenschutz',
     privacy_text:
-      '## Verantwortlich\n\nWIR.DE aktive Nachbarn. Kontaktdaten siehe Impressum.\n\n' +
+      '## Verantwortlich\n\nWIR.DE Aktive Nachbarn UG (haftungsbeschränkt). Kontaktdaten siehe Impressum.\n\n' +
       '## Was gespeichert wird\n\nName oder Spitzname der Listeninhaber, Tag und Monat ihres Festes (ohne Jahr), Wünsche (Titel, Links, Preis, Bild, Kommentar). Reservierungen werden anonym gespeichert: ohne Name und Kontakt der schenkenden Person.\n\n' +
       '## Wo\n\nDie Daten liegen in einer Google-Tabelle in Google Workspace; Zugriff hat nur die Administration. Die Website liegt auf GitHub Pages. GitHub und Google führen eigene technische Protokolle (z. B. IP-Adressen).\n\n' +
       '## In deinem Browser\n\nNur deine Schlüssel (persönlicher Link, Gruppenlinks, Storno-Codes) und die gewählte Sprache. Keine Cookies, keine Analyse, keine Werbung.\n\n' +
