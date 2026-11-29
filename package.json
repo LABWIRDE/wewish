@@ -1,0 +1,10 @@
+{
+  "name": "wewish",
+  "private": true,
+  "description": "WeWish — wish lists for family and friends (GitHub Pages + Google Apps Script)",
+  "scripts": {
+    "dev": "node test/dev-server.js 8080",
+    "test": "node --test test/backend.test.js && node test/e2e.js"
+  },
+  "devDependencies": { "playwright": "^1.50.0" }
+}
